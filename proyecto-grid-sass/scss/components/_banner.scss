@@ -1,0 +1,8 @@
+@use '../base/placeholders';
+
+.banner {
+  @extend %box-base;
+  background-color: #fde68a;
+  font-weight: bold;
+  text-align: center;
+}
