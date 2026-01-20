@@ -1,0 +1,7 @@
+@use "../base/placeholders" ;
+
+.card {
+    @extend %box-base;
+    border: 2px solid #818181;
+    
+}

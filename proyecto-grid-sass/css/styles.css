@@ -1,0 +1,140 @@
+/* Valores para breakpoints: sm md lg */
+/* invacion = en ste caso seria @include <referencia del archivo: .responde-to(argumento) */
+/* a diferencia entre el mixins el placeholder no recibe propiedades */
+/* invocacion = @extend %box-base (nombre placeholder) */
+.card, .banner {
+  padding: 16px;
+  border-radius: 8px;
+  background-color: #f3f4f6;
+  box-sizing: border-box;
+}
+
+.banner {
+  background-color: #fde68a;
+  font-weight: 600;
+  text-align: center;
+}
+
+.card {
+  border: 2px solid #818181;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+[class^=col-] {
+  flex: 0 0 auto;
+}
+
+.col-1 {
+  width: 8.3333333333%;
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .col-1 {
+    width: 100%;
+  }
+}
+
+.col-2 {
+  width: 16.6666666667%;
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .col-2 {
+    width: 100%;
+  }
+}
+
+.col-3 {
+  width: 25%;
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .col-3 {
+    width: 100%;
+  }
+}
+
+.col-4 {
+  width: 33.3333333333%;
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .col-4 {
+    width: 100%;
+  }
+}
+
+.col-5 {
+  width: 41.6666666667%;
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .col-5 {
+    width: 100%;
+  }
+}
+
+.col-6 {
+  width: 50%;
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .col-6 {
+    width: 100%;
+  }
+}
+
+.col-7 {
+  width: 58.3333333333%;
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .col-7 {
+    width: 100%;
+  }
+}
+
+.col-8 {
+  width: 66.6666666667%;
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .col-8 {
+    width: 100%;
+  }
+}
+
+.col-9 {
+  width: 75%;
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .col-9 {
+    width: 100%;
+  }
+}
+
+.col-10 {
+  width: 83.3333333333%;
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .col-10 {
+    width: 100%;
+  }
+}
+
+.col-11 {
+  width: 91.6666666667%;
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .col-11 {
+    width: 100%;
+  }
+}
+
+.col-12 {
+  width: 100%;
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .col-12 {
+    width: 100%;
+  }
+}
+
+/*# sourceMappingURL=styles.css.map */
