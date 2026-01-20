@@ -1,0 +1,17 @@
+/* Valores para breakpoints: sm md lg */
+/* invacion = en ste caso seria @include <referencia del archivo: .responde-to(argumento) */
+@mixin respond-to($breakpoint){
+    @if $breakpoint == sm {
+        @media (max-width: 576px) {
+        @content;
+        }
+    } @else if $breakpoint == md {
+        @media (min-width: 768px) and (max-width: 1024px) {
+        @content;
+        }
+    } @else if $breakpoint == lg {
+        @media (min-width: 1025px) {
+        @content;
+        }
+    }
+} 

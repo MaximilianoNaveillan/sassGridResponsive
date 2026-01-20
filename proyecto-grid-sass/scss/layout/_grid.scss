@@ -1,0 +1,17 @@
+@use "../base/mixins" as m;
+@use "../base/funtions" as f; 
+.grid{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+[class^="col-"] {
+    flex: 0 0 auto;   
+}
+
+@for $i from 1 through 12 {
+    .col-#{$i} {
+        width: f.calculate-width($i);
+    }
+}
