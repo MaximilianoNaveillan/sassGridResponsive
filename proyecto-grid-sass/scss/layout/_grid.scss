@@ -11,10 +11,19 @@
 }
 
 @for $i from 1 through 12 {
-  .col-#{$i} {
+  .col-md-#{$i} {
     width: f.calculate-width($i);
     @include m.respond-to(md) {
       width: 100%;
     }
   }
-} 
+}
+
+@for $i from 1 through 12 {
+  .col-lg-#{$i} {
+    width: f.calculate-width($i);
+    @include m.respond-to(lg) {
+      width: 100%;
+    }
+  }
+}
